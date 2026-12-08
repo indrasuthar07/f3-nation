@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.10.2](https://github.com/F3-Nation/f3-nation/compare/homepage@1.10.1...homepage@1.10.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **homepage:** keep region leadership visible when AO pins appear ([#1989](https://github.com/F3-Nation/f3-nation/issues/1989)) ([5219890](https://github.com/F3-Nation/f3-nation/commit/5219890dd2c9a4a82ad68a8111c81112473dfa7c))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/ui bumped to 0.3.4
+
 ## [1.10.1](https://github.com/F3-Nation/f3-nation/compare/homepage@1.10.0...homepage@1.10.1) (2026-11-29)
 
 
